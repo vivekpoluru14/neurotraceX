@@ -1,39 +1,20 @@
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-# 🧠 NEUROTRACEX
-### Trace the Behavior. Expose the Threat.
+# Run and deploy your AI Studio app
 
-**NEUROTRACEX** is an AI-assisted malware classification and cybersecurity threat intelligence platform designed to demonstrate automated malware investigation, threat detection, and digital forensic analysis through a unified security workstation.
+This contains everything you need to run your app locally.
 
-The platform combines modern web technologies, Google Gemini AI integration, malware classification workflows, security intelligence, and forensic reporting to provide an interactive environment for exploring suspicious files and understanding potential cyber threats.
+View your app in AI Studio: https://ai.studio/apps/f3bfc554-3216-4888-a269-93563a38f378
 
-### 🚀 Key Features
+## Run Locally
 
-- **Malware Classification:** Structured malware analysis workflows with malicious, clean, and suspicious verdicts.
-- **AI Integration:** Google Gemini API integration for AI-assisted analysis.
-- **Threat Intelligence:** VirusTotal detection consensus and YARA signature matching workflows.
-- **Memory Forensics:** Volatility 3-inspired memory analysis and behavioral investigation.
-- **Deep Learning Architecture:** Hybrid CNN (ResNet-18) + LSTM classification architecture.
-- **QR-Based File Intake:** Mobile-friendly QR code scanning and file submission.
-- **Security Authentication:** Gmail-based registration, password hashing, account verification, and session management.
-- **Forensic Reports:** Detailed reports containing file hashes, malware families, confidence scores, detection sources, and behavioral summaries.
-- **Audit Logging:** Security event tracking and authentication activity monitoring.
-- **Progressive Web App:** PWA icon generation and application support.
+**Prerequisites:**  Node.js
 
-### 🛠️ Technology Stack
 
-- **Frontend:** React 19, TypeScript, Vite
-- **Backend:** Node.js, Express.js
-- **AI Integration:** Google Gemini API
-- **Database Integration:** Supabase
-- **Security:** bcrypt, cryptographic hashing
-- **Visualization:** Recharts, Lucide React
-- **File Processing:** Multer, Sharp
-- **Reporting:** jsPDF, html2canvas
-- **Email Services:** Nodemailer
-- **QR Generation:** qrcode
-
-### 🎯 Project Objective
-
-To demonstrate how AI-assisted analysis, malware classification techniques, threat intelligence, and digital forensics can be brought together into a centralized cybersecurity investigation platform.
-
-**NEUROTRACEX – Trace the Behavior. Expose the Threat.**
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/* Universal Times New Roman Typography Enforcement */
+:root,
+html,
+body,
+*,
+*::before,
+*::after,
+button,
+input,
+optgroup,
+select,
+textarea,
+pre,
+code,
+kbd,
+samp,
+svg text,
+.font-sans,
+.font-mono,
+.font-serif {
+  font-family: "Times New Roman", Times, "Nimbus Roman No9 L", "Liberation Serif", serif !important;
+}
+
+@layer utilities {
+  .font-times,
+  .font-sans,
+  .font-mono,
+  .font-serif {
+    font-family: "Times New Roman", Times, "Nimbus Roman No9 L", "Liberation Serif", serif !important;
+  }
+
+  /* Campus Sentinel Tactical Military Gold/Olive Grid background */
+  .bg-campus-sentinel-grid {
+    background-color: #0f1216;
+    background-image: 
+      radial-gradient(circle at 50% 25%, rgba(223, 159, 72, 0.15) 0%, rgba(159, 184, 101, 0.10) 35%, transparent 70%),
+      linear-gradient(to right, rgba(223, 159, 72, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(159, 184, 101, 0.06) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+  }
+
+  /* Futuristic Cyber Grid background */
+  .bg-cyber-grid {
+    background-image: 
+      radial-gradient(circle at 50% 50%, rgba(223, 159, 72, 0.08) 0%, transparent 60%),
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 32px 32px, 32px 32px;
+  }
+
+  /* Campus Sentinel / Cyber Eagles Gold Grid */
+  .bg-cyber-eagles-grid {
+    background-color: #0f1216;
+    background-image: 
+      radial-gradient(circle at 50% 30%, rgba(223, 159, 72, 0.18) 0%, rgba(159, 184, 101, 0.12) 35%, transparent 70%),
+      linear-gradient(to right, rgba(223, 159, 72, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(159, 184, 101, 0.08) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+  }
+
+  .glow-border-gold {
+    box-shadow: 0 0 20px -3px rgba(223, 159, 72, 0.4), inset 0 0 15px -3px rgba(223, 159, 72, 0.15);
+  }
+
+  .glow-border-olive {
+    box-shadow: 0 0 20px -3px rgba(159, 184, 101, 0.4), inset 0 0 15px -3px rgba(159, 184, 101, 0.15);
+  }
+
+  .glow-border-fuchsia {
+    box-shadow: 0 0 20px -3px rgba(223, 159, 72, 0.4), inset 0 0 20px -3px rgba(223, 159, 72, 0.15);
+  }
+
+  .text-neon-fuchsia {
+    text-shadow: 0 0 10px rgba(223, 159, 72, 0.8), 0 0 20px rgba(159, 184, 101, 0.5);
+  }
+
+  .text-sentinel-gold {
+    background: linear-gradient(90deg, #df9f48 0%, #d4be6b 50%, #9fb865 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Scanline CRT overlay effect */
+  .bg-scanline {
+    background: linear-gradient(
+      rgba(18, 16, 16, 0) 50%, 
+      rgba(0, 0, 0, 0.25) 50%
+    );
+    background-size: 100% 4px;
+  }
+
+  /* Glowing borders */
+  .glow-border-cyan {
+    box-shadow: 0 0 15px -3px rgba(223, 159, 72, 0.3), inset 0 0 15px -3px rgba(223, 159, 72, 0.1);
+  }
+
+  .glow-border-amber {
+    box-shadow: 0 0 15px -3px rgba(223, 159, 72, 0.35), inset 0 0 15px -3px rgba(223, 159, 72, 0.15);
+  }
+
+  .glow-border-rose {
+    box-shadow: 0 0 15px -3px rgba(244, 63, 94, 0.3), inset 0 0 15px -3px rgba(244, 63, 94, 0.1);
+  }
+
+  /* Custom scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0f1216;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #252b33;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #df9f48;
+  }
+}
+
+/* Animations */
+@keyframes radar-sweep {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.animate-radar {
+  animation: radar-sweep 8s linear infinite;
+}

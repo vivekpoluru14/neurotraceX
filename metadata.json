@@ -1,0 +1,10 @@
+{
+  "name": "NEUROTRACEX - Deep Learning Malware Classification Suite",
+  "description": "Trace the Behavior. Expose the Threat. Enterprise-grade automated malware family classification and threat forensics platform.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
